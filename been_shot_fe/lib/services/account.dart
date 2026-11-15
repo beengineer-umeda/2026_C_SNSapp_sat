@@ -37,7 +37,7 @@ class AccountService {
 
   Future<String?> refreshAccessToken(String refreshToken) async {
     final dioClient = DioClient();
-    final url = '$baseUrl/refresh/';
+    final url = '$baseUrl/token/refresh/';
     final response = await dioClient.unauthDio.post(
       url,
       data: {'refresh': refreshToken},
