@@ -1,5 +1,4 @@
 import 'package:dio/dio.dart';
-import 'package:riverpod/riverpod.dart';
 
 import '../models/login_user.dart';
 import '../models/signup_user.dart';
