@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // coverage:ignore-file
-// ignore_for_file: type=lint
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'posts.dart';
@@ -9,6 +9,7 @@ part of 'posts.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
 // dart format off
 T _$identity<T>(T value) => value;
 
@@ -27,23 +28,29 @@ $PostUserCopyWith<PostUser> get copyWith => _$PostUserCopyWithImpl<PostUser>(thi
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as PostUser;
   properties
     ..add(DiagnosticsProperty('type', 'PostUser'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('username', username))..add(DiagnosticsProperty('icon', icon));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('username', _this.username))..add(DiagnosticsProperty('icon', _this.icon));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is PostUser&&(identical(other.id, id) || other.id == id)&&(identical(other.username, username) || other.username == username)&&(identical(other.icon, icon) || other.icon == icon));
+  final _this = this as PostUser;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PostUser&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.username, _this.username) || other.username == _this.username)&&(identical(other.icon, _this.icon) || other.icon == _this.icon));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,username,icon);
+int get hashCode {
+  final _this = this as PostUser;
+  return Object.hash(runtimeType,_this.id,_this.username,_this.icon);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PostUser(id: $id, username: $username, icon: $icon)';
+  final _this = this as PostUser;
+  return 'PostUser(id: ${_this.id}, username: ${_this.username}, icon: ${_this.icon})';
 }
 
 
@@ -72,7 +79,7 @@ class _$PostUserCopyWithImpl<$Res>
 /// Create a copy of PostUser
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? username = null,Object? icon = freezed,}) {
-  return _then(_self.copyWith(
+  return _then(PostUser(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,username: null == username ? _self.username : username // ignore: cast_nullable_to_non_nullable
 as String,icon: freezed == icon ? _self.icon : icon // ignore: cast_nullable_to_non_nullable
@@ -236,23 +243,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'PostUser'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('username', username))..add(DiagnosticsProperty('icon', icon));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PostUser&&(identical(other.id, id) || other.id == id)&&(identical(other.username, username) || other.username == username)&&(identical(other.icon, icon) || other.icon == icon));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _PostUser&&(identical(other.id, id) || other.id == id)&&(identical(other.username, username) || other.username == username)&&(identical(other.icon, icon) || other.icon == icon));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,username,icon);
+int get hashCode {
+    return Object.hash(runtimeType,id,username,icon);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'PostUser(id: $id, username: $username, icon: $icon)';
+    return 'PostUser(id: $id, username: $username, icon: $icon)';
 }
 
 
@@ -308,23 +317,29 @@ $PostCopyWith<Post> get copyWith => _$PostCopyWithImpl<Post>(this as Post, _$ide
 
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
+  final _this = this as Post;
   properties
     ..add(DiagnosticsProperty('type', 'Post'))
-    ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('user', user))..add(DiagnosticsProperty('content', content))..add(DiagnosticsProperty('photo', photo))..add(DiagnosticsProperty('createdAt', createdAt));
+    ..add(DiagnosticsProperty('id', _this.id))..add(DiagnosticsProperty('user', _this.user))..add(DiagnosticsProperty('content', _this.content))..add(DiagnosticsProperty('photo', _this.photo))..add(DiagnosticsProperty('createdAt', _this.createdAt));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is Post&&(identical(other.id, id) || other.id == id)&&(identical(other.user, user) || other.user == user)&&(identical(other.content, content) || other.content == content)&&(identical(other.photo, photo) || other.photo == photo)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+  final _this = this as Post;
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Post&&(identical(other.id, _this.id) || other.id == _this.id)&&(identical(other.user, _this.user) || other.user == _this.user)&&(identical(other.content, _this.content) || other.content == _this.content)&&(identical(other.photo, _this.photo) || other.photo == _this.photo)&&(identical(other.createdAt, _this.createdAt) || other.createdAt == _this.createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,user,content,photo,createdAt);
+int get hashCode {
+  final _this = this as Post;
+  return Object.hash(runtimeType,_this.id,_this.user,_this.content,_this.photo,_this.createdAt);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'Post(id: $id, user: $user, content: $content, photo: $photo, createdAt: $createdAt)';
+  final _this = this as Post;
+  return 'Post(id: ${_this.id}, user: ${_this.user}, content: ${_this.content}, photo: ${_this.photo}, createdAt: ${_this.createdAt})';
 }
 
 
@@ -353,7 +368,7 @@ class _$PostCopyWithImpl<$Res>
 /// Create a copy of Post
 /// with the given fields replaced by the non-null parameter values.
 @pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? user = null,Object? content = null,Object? photo = freezed,Object? createdAt = null,}) {
-  return _then(_self.copyWith(
+  return _then(Post(
 id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
 as int,user: null == user ? _self.user : user // ignore: cast_nullable_to_non_nullable
 as PostUser,content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
@@ -530,23 +545,25 @@ Map<String, dynamic> toJson() {
 }
 @override
 void debugFillProperties(DiagnosticPropertiesBuilder properties) {
-  properties
+    properties
     ..add(DiagnosticsProperty('type', 'Post'))
     ..add(DiagnosticsProperty('id', id))..add(DiagnosticsProperty('user', user))..add(DiagnosticsProperty('content', content))..add(DiagnosticsProperty('photo', photo))..add(DiagnosticsProperty('createdAt', createdAt));
 }
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Post&&(identical(other.id, id) || other.id == id)&&(identical(other.user, user) || other.user == user)&&(identical(other.content, content) || other.content == content)&&(identical(other.photo, photo) || other.photo == photo)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
+    return identical(this, other) || (other.runtimeType == runtimeType&&other is _Post&&(identical(other.id, id) || other.id == id)&&(identical(other.user, user) || other.user == user)&&(identical(other.content, content) || other.content == content)&&(identical(other.photo, photo) || other.photo == photo)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,id,user,content,photo,createdAt);
+int get hashCode {
+    return Object.hash(runtimeType,id,user,content,photo,createdAt);
+}
 
 @override
 String toString({ DiagnosticLevel minLevel = DiagnosticLevel.info }) {
-  return 'Post(id: $id, user: $user, content: $content, photo: $photo, createdAt: $createdAt)';
+    return 'Post(id: $id, user: $user, content: $content, photo: $photo, createdAt: $createdAt)';
 }
 
 

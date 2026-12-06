@@ -6,21 +6,49 @@ part of 'post_list.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
+@ProviderFor(PostList)
+final postListProvider = PostListProvider._();
+
+final class PostListProvider
+    extends $AsyncNotifierProvider<PostList, List<Post>> {
+  PostListProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'postListProvider',
+        isAutoDispose: true,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$postListHash();
+
+  @$internal
+  @override
+  PostList create() => PostList();
+}
+
 String _$postListHash() => r'412c6f7487a94405aee1e43c634c05a3360adc9d';
 
-/// See also [PostList].
-@ProviderFor(PostList)
-final postListProvider =
-    AutoDisposeAsyncNotifierProvider<PostList, List<Post>>.internal(
-      PostList.new,
-      name: r'postListProvider',
-      debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
-          ? null
-          : _$postListHash,
-      dependencies: null,
-      allTransitiveDependencies: null,
-    );
-
-typedef _$PostList = AutoDisposeAsyncNotifier<List<Post>>;
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package
+abstract class _$PostList extends $AsyncNotifier<List<Post>> {
+  FutureOr<List<Post>> build();
+  @$mustCallSuper
+  @override
+  WhenComplete runBuild() {
+    final ref = this.ref as $Ref<AsyncValue<List<Post>>, List<Post>>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<AsyncValue<List<Post>>, List<Post>>,
+              AsyncValue<List<Post>>,
+              Object?,
+              Object?
+            >;
+    return element.handleCreate(ref, build);
+  }
+}

@@ -6,21 +6,49 @@ part of 'initial_route.dart';
 // RiverpodGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
+@ProviderFor(InitialRoute)
+final initialRouteProvider = InitialRouteProvider._();
+
+final class InitialRouteProvider
+    extends $AsyncNotifierProvider<InitialRoute, String> {
+  InitialRouteProvider._()
+    : super(
+        from: null,
+        argument: null,
+        retry: null,
+        name: r'initialRouteProvider',
+        isAutoDispose: false,
+        dependencies: null,
+        $allTransitiveDependencies: null,
+      );
+
+  @override
+  String debugGetCreateSourceHash() => _$initialRouteHash();
+
+  @$internal
+  @override
+  InitialRoute create() => InitialRoute();
+}
+
 String _$initialRouteHash() => r'e99eae66c156c8c86c1e80e403f6a4b2a0749668';
 
-/// See also [InitialRoute].
-@ProviderFor(InitialRoute)
-final initialRouteProvider =
-    AsyncNotifierProvider<InitialRoute, String>.internal(
-      InitialRoute.new,
-      name: r'initialRouteProvider',
-      debugGetCreateSourceHash: const bool.fromEnvironment('dart.vm.product')
-          ? null
-          : _$initialRouteHash,
-      dependencies: null,
-      allTransitiveDependencies: null,
-    );
-
-typedef _$InitialRoute = AsyncNotifier<String>;
-// ignore_for_file: type=lint
-// ignore_for_file: subtype_of_sealed_class, invalid_use_of_internal_member, invalid_use_of_visible_for_testing_member, deprecated_member_use_from_same_package
+abstract class _$InitialRoute extends $AsyncNotifier<String> {
+  FutureOr<String> build();
+  @$mustCallSuper
+  @override
+  WhenComplete runBuild() {
+    final ref = this.ref as $Ref<AsyncValue<String>, String>;
+    final element =
+        ref.element
+            as $ClassProviderElement<
+              AnyNotifier<AsyncValue<String>, String>,
+              AsyncValue<String>,
+              Object?,
+              Object?
+            >;
+    return element.handleCreate(ref, build);
+  }
+}
