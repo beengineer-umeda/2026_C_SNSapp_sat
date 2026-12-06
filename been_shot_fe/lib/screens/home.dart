@@ -14,7 +14,9 @@ class HomePage extends ConsumerWidget {
     final asyncPosts = ref.watch(postListProvider);
 
     return Scaffold(
-      appBar: AppBar(toolbarHeight: 5.0),
+      appBar: AppBar(
+        toolbarHeight: 5.0,
+      ),
       body: RefreshIndicator(
         onRefresh: () async {
           ref.invalidate(postListProvider);
@@ -29,7 +31,10 @@ class HomePage extends ConsumerWidget {
                 children: const [
                   SizedBox(height: 80),
                   Center(
-                    child: Text('投稿がありません', style: TextStyle(fontSize: 18)),
+                    child: Text(
+                      '投稿がありません',
+                      style: TextStyle(fontSize: 18),
+                    ),
                   ),
                 ],
               );
