@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$PostForm {
 
- String get content; File? get photo;
+ String get content; XFile? get photo;
 /// Create a copy of PostForm
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -51,7 +51,7 @@ abstract mixin class $PostFormCopyWith<$Res>  {
   factory $PostFormCopyWith(PostForm value, $Res Function(PostForm) _then) = _$PostFormCopyWithImpl;
 @useResult
 $Res call({
- String content, File? photo
+ String content, XFile? photo
 });
 
 
@@ -72,7 +72,7 @@ class _$PostFormCopyWithImpl<$Res>
   return _then(PostForm(
 content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
 as String,photo: freezed == photo ? _self.photo : photo // ignore: cast_nullable_to_non_nullable
-as File?,
+as XFile?,
   ));
 }
 
@@ -157,7 +157,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String content,  File? photo)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String content,  XFile? photo)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _PostForm() when $default != null:
 return $default(_that.content,_that.photo);case _:
@@ -178,7 +178,7 @@ return $default(_that.content,_that.photo);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String content,  File? photo)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String content,  XFile? photo)  $default,) {final _that = this;
 switch (_that) {
 case _PostForm():
 return $default(_that.content,_that.photo);case _:
@@ -198,7 +198,7 @@ return $default(_that.content,_that.photo);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String content,  File? photo)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String content,  XFile? photo)?  $default,) {final _that = this;
 switch (_that) {
 case _PostForm() when $default != null:
 return $default(_that.content,_that.photo);case _:
@@ -217,7 +217,7 @@ class _PostForm extends PostForm {
   
 
 @override final  String content;
-@override final  File? photo;
+@override final  XFile? photo;
 
 /// Create a copy of PostForm
 /// with the given fields replaced by the non-null parameter values.
@@ -251,7 +251,7 @@ abstract mixin class _$PostFormCopyWith<$Res> implements $PostFormCopyWith<$Res>
   factory _$PostFormCopyWith(_PostForm value, $Res Function(_PostForm) _then) = __$PostFormCopyWithImpl;
 @override @useResult
 $Res call({
- String content, File? photo
+ String content, XFile? photo
 });
 
 
@@ -272,7 +272,7 @@ class __$PostFormCopyWithImpl<$Res>
   return _then(_PostForm(
 content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
 as String,photo: freezed == photo ? _self.photo : photo // ignore: cast_nullable_to_non_nullable
-as File?,
+as XFile?,
   ));
 }
 
